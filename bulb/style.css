@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#bulb{
+    height: 500px;
+    width: 500px;
+    background-color: transparent;
+    border-radius: 50%;
+    border: 5px solid black;
+    margin-left: 450px;
+    margin-top: 50px;
+}
+
+button{
+    margin-top: 80px;
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-left: 650px;
+}
